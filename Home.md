@@ -49,4 +49,4 @@ compressor.delete → Delete compressors.
 
 compressor.reload → Reload configs.
 
-compressor.admin → Full access.
+compressor.* → Full access.
