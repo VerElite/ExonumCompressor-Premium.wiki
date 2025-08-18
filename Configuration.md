@@ -5,36 +5,36 @@ Example: CoinCompressor.yml
 
 🔑 **Block Types**
 
-The block section defines how the compressor is recognized in-game.
+* The block section defines how the compressor is recognized in-game.
 
-**`MATERIAL` → A vanilla Minecraft block**
-**Example: ANVIL, BEDROCK, FURNACE**
+* `MATERIAL` → A vanilla Minecraft block
+* Example: ANVIL, BEDROCK, FURNACE
 
-`SERVER_ITEM` → A custom item saved using ItemEdit’s ServerItem system
-Example: coin_compressor
+* `SERVER_ITEM` → A custom item saved using ItemEdit’s ServerItem system
+* Example: coin_compressor
 
 💾 **Using SERVER_ITEM**
 
 To use a custom item as a compressor or recipe ingredient, first save it with ItemEdit:
 
-**/serveritem save <name>**
+* `/serveritem save <name>`
 
 Example:
 
-**/serveritem save coin_compressor - this is the name would be use in the GUI Editor or Config.**
+* /serveritem save coin_compressor - this is the name would be use in the GUI Editor or Config.
 
-🍳 **Recipes**
+🍳 Recipes
 
-**Each recipe has 3 main parts: input, output, and delay.**
+Each recipe has 3 main parts: input, output, and delay.
 
-**Fields:**
+Fields:
 
-**`type: MATERIAL (vanilla item) or SERVER_ITEM (custom ItemEdit item)`**
+* `type: MATERIAL (vanilla item) or SERVER_ITEM (custom ItemEdit item)`
 
-**`id: The item/block ID (example: STONE, GOLD_INGOT, coin_item)`**
+* `id: The item/block ID (example: STONE, GOLD_INGOT, coin_item)`
 
-**`amount: How many items required/produced`**
+* `amount: How many items required/produced`
 
-**`delay: Processing time in ticks (20 ticks = 1 second)`**
+* `delay: Processing time in ticks (20 ticks = 1 second)`
 
 You don't have to worry, things in /compressor edit <compressor> will tell you what to do.
