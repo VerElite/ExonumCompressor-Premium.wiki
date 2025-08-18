@@ -1,4 +1,4 @@
-Exonum Block Compressor Wiki
+Exonum Compressor Wiki
 
 
 **Overview**
@@ -7,9 +7,9 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 
 **Features**
 
-* Unlimited Compressors: Create as many machines as you want.
+* Unlimited Compressors: Create as many compressor as you want.
 
-* Flexible Recipes: Any item can be converted into any other item.
+* Flexible Recipes: Any item can be converted into any other item can create unlimited recipes.
 
 * Each compressor has its own permissions, which can be configured through gui editor or config files.
 
