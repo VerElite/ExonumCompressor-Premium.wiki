@@ -1,0 +1,3 @@
+After downloaded. You will receive an example.yml file in compressors folder.
+
+[#Example.yml](https://github.com/user-attachments/files/21832677/Example.yml)
