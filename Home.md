@@ -21,6 +21,6 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 
 * YAML Configs: Easy to configure, reload without server restart.
 
-* Multi-Version Support: Compatible with Minecraft 1.13 → 1.21+.
+* Multi-Version Support: Compatible with Minecraft `1.13 → 1.21x.`
 
 * Lightweight: No external database needed; minimal server impact.
