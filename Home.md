@@ -11,6 +11,8 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 
 * Flexible Recipes: Any item can be converted into any other item.
 
+* Each compressor has its own permissions, which can be configured through gui editor or config files.
+
 * Custom Blocks: Compressors can appear as vanilla blocks (e.g., Anvil) or ItemEdit items.
 
 * GUI Recipe Editor: Edit recipes through an in-game GUI.
