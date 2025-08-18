@@ -22,15 +22,3 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 * Multi-Version Support: Compatible with Minecraft 1.13 → 1.21+.
 
 * Lightweight: No external database needed; minimal server impact.
-
-`**Installation**`
-
-* Place ExonumCompressor.jar in your server's plugins/ folder.
-
-* Start the server to generate default configuration files.
-
-* Edit compressor configurations in /plugins/ExonumCompressor/compressors/.
-
-* Reload configs using the command:
-
-/compressor reload
