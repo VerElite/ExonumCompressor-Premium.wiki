@@ -3,6 +3,55 @@
 Each compressor is defined inside a .yml file inside the plugin’s /compressors folder.
 Example: CoinCompressor.yml
 
+```
+# ==========================
+# Coin Compressor Definition
+# ==========================
+# This file defines a block compressor.
+# A "compressor" takes certain items (input) and converts them into other items (output)
+# according to the recipes you set here.
+
+# do not change this name
+name: #example   # Display name of this compressor (used internally for info/logs, not for commands) (name will be recognized in the folder name. #example.yml)
+
+# [Important] Using A Vanilla MATERIAL will block it from placing it. Recommended using SERVER_ITEM
+block:
+  type: MATERIAL         # The source type of the compressor block item
+    # - MATERIAL = vanilla Minecraft item/block
+    # - SERVER_ITEM = custom ItemEdit item
+    # If you create a "coin_compressor" custom item in ItemEdit later,
+  # change this to: type: SERVER_ITEM
+  id: ANVIL              # The vanilla Minecraft block to represent the compressor.
+  # If you later use SERVER_ITEM, change to: id: coin_compressor
+  # Setup your own permission, preventing compressor from activate.
+  permission: 'exonumcompressor.example'
+
+recipes:
+  # === Recipe 1 ===
+  gold_to_block:
+    input:
+      type: SERVER_ITEM  # Input type for this recipe. SERVER_ITEM is a custom item type from ItemEdit
+      id: gold_coin      # Must match the ItemEdit ID for your gold coin
+      amount: 9          # Number of input items required
+    output:
+      type: MATERIAL     # Output type is a vanilla block
+      id: GOLD_BLOCK     # Vanilla Minecraft block name
+      amount: 1          # Number of output items produced
+    ticks: 20            # Processing delay (20 ticks = 1 second)
+
+  # === Recipe 2 ===
+  block_to_coin:
+    input:
+      type: MATERIAL     # Input type for this recipe
+      id: STONE          # Vanilla Minecraft material name
+      amount: 4          # Number of input items required
+    output:
+      type: SERVER_ITEM  # Output type is a custom ItemEdit item
+      id: gold_coin      # Item ID for gold coin in ItemEdit
+      amount: 1          # Number of output items produced
+    ticks: 40            # Processing delay (40 ticks = 2 second)
+```
+
 🔑 **Block Types and Permission**
 
 * The block section defines how the compressor is recognized in-game.
