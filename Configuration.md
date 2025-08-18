@@ -1,6 +1,6 @@
 ⚙️ **Compressor Definition**
 
-Before you u run the /compressor make sure you create your own compressor file first. Read down below how to add a new one.
+Before you u run /compressor make sure server-item of yours is exist so it much easier to put in the config/gui editing. Read down below how to add a new one.
 
 Each compressor is defined inside a .yml file inside the plugin’s /compressors folder.
 Example: CoinCompressor.yml
