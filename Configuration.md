@@ -1,9 +1,9 @@
-⚙️ Compressor Definition
+⚙️ **Compressor Definition**
 
 Each compressor is defined inside a .yml file inside the plugin’s /compressors folder.
 Example: CoinCompressor.yml
 
-🔑 Block Types
+🔑 **Block Types**
 
 The block section defines how the compressor is recognized in-game.
 
@@ -13,7 +13,7 @@ Example: ANVIL, BEDROCK, FURNACE
 `SERVER_ITEM` → A custom item saved using ItemEdit’s ServerItem system
 Example: coin_compressor
 
-💾 Using SERVER_ITEM
+💾 **Using SERVER_ITEM**
 
 To use a custom item as a compressor or recipe ingredient, first save it with ItemEdit:
 
@@ -23,7 +23,7 @@ Example:
 
 /serveritem save coin_compressor - this is the name would be use in the GUI Editor or Config.
 
-🍳 Recipes
+🍳 **Recipes**
 
 Each recipe has 3 main parts: input, output, and delay.
 
