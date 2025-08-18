@@ -3,7 +3,7 @@
 Each compressor is defined inside a .yml file inside the plugin’s /compressors folder.
 Example: CoinCompressor.yml
 
-🔑 **Block Types**
+🔑 **Block Types and Permission**
 
 * The block section defines how the compressor is recognized in-game.
 
@@ -12,6 +12,8 @@ Example: CoinCompressor.yml
 
 * `SERVER_ITEM` → A custom item saved using ItemEdit’s ServerItem system
 * Example: coin_compressor
+
+* There is a permission for each compressor. You can edit it through gui or config.
 
 💾 **Using SERVER_ITEM**
 
