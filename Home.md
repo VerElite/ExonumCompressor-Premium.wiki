@@ -4,7 +4,7 @@ Exonum Compressor Wiki
 **Overview**
 
 Exonum Block Compressor is a Minecraft plugin that allows players to compress and transform items into other items using customizable compressor blocks. It fully supports vanilla items and custom items via ItemEdit, offering a flexible, lightweight, and easy-to-use system for item management.
-
+-
 
 **Features**
 
@@ -26,6 +26,7 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 
 * Lightweight: No external database needed; minimal server impact.
 
+-
 
 **Commands & Permissions**
 
@@ -38,6 +39,7 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 * /compressor delete <name> → Delete a compressor
 
 * /compressor reload/version → Reload all configs and check current version.
+-
 
 **🔒 Permissions**
 
@@ -53,6 +55,7 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 
 * compressor.* → Full access.
 
+-
 **FAQ**
 -
 
