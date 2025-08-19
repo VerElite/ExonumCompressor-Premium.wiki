@@ -33,9 +33,9 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 
 * /compressor create <name> → Create a new compressor.
 
-* /compressor edit <compressor> → Open a specific compressor.
+* /compressor edit <compressor> → edit a specific compressor.
 
-* /compressor delete <name> → Delete a compressor (with confirmation).
+* /compressor delete <name> → Delete a compressor
 
 * /compressor reload/version → Reload all configs and check current version.
 
