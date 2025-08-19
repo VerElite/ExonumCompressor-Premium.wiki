@@ -52,3 +52,19 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 * compressor.version → Reload configs.
 
 * compressor.* → Full access.
+
+**FAQ**
+❓ Can I use only vanilla items?
+➡️ Yes, just use MATERIAL.
+
+❓ Can I make custom-to-custom recipes?
+➡️ Yes, with ItemEdit SERVER_ITEM.
+
+❓ Does it support 1.20 / 1.21?
+➡️ Yes, fully tested.
+
+Support
+
+💬 [Discord](https://discord.gg/EswAaEsP)
+
+🐞 Report bugs in Discord
