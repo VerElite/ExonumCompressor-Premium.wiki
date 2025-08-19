@@ -27,7 +27,7 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 
 * Lightweight: No external database needed; minimal server impact.
 
-
+## 
 
 **Commands & Permissions**
 
