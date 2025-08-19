@@ -54,6 +54,7 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 * compressor.* → Full access.
 
 **FAQ**
+
 ❓ Can I use only vanilla items?
 ➡️ Yes, just use MATERIAL.
 
