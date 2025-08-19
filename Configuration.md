@@ -1,9 +1,50 @@
 ⚙️ **Compressor Definition**
 
+Configuration
+🗂 `settings.yml`
+
+General plugin settings. Example:
+
+```
+# =============================
+# Main Settings
+# =============================
+
+# For now, 'general' is just decorative — no functional changes - future made will be added soon. stay tune!
+# These are for future's development features.
+general:
+  enable: true       # Master on/off switch for the entire plugin. If false, this feature is disabled.
+  language: en       # Language code for messages.yml (e.g., en, fr, de). this feature is disabled.
+  global-task-compressor: false # This is functioning. # Task mode: false = per-player tasks (May causes lags.), true = one global task.
+
+# =============================
+# Compressor Event Settings
+# =============================
+compressor:
+  events:
+    pickup:
+      enabled: true   # Trigger when a player picks up an item; checks inventory for compressors.
+      delay: 20       # Delay in ticks (20 ticks = 1 second) before checking, allowing the item to be in inventory first.
+
+    drop:
+      enabled: true   # Trigger when a player drops an item; checks inventory for compressors.
+      delay: 20       # Delay before re-checking after the drop; prevents compressing if the compressor was dropped.
+
+    click:
+      enabled: true  # Trigger when a player clicks in inventory; detects compressors being moved in or out.
+      delay: 20       # Delay before re-checking after the click.
+
+    break:
+      enabled: true   # If true → when a player breaks a block, the plugin will check their inventory for compressors and automatically compress items from each block broken.
+      delay: 20       # Delay before checking after the break; ensures drops are added to inventory first.
+```
+
 Before you u run /compressor make sure server-item of yours is exist so it much easier to put in the config/gui editing. Read down below how to add a new one.
 
 Each compressor is defined inside a .yml file inside the plugin’s /compressors folder.
-Example: CoinCompressor.yml
+🗂 #Example.yml
+
+Defines a custom compressor and its recipes. Example:
 
 ```
 # ==========================
