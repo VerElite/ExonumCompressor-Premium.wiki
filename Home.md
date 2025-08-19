@@ -69,7 +69,7 @@ Exonum Block Compressor is a Minecraft plugin that allows players to compress an
 ❓ Does it support 1.20 / 1.21?
 ➡️ Yes, fully tested.
 
-Support
+**Support**
 
 💬 [Discord](https://discord.gg/EswAaEsP)
 
